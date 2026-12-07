@@ -2,7 +2,7 @@
   "version": 1,
   "repo": "time-two/miwa-media",
   "branch": "main",
-  "total": 7485,
+  "total": 7488,
   "categories": [
     "Anime",
     "Coquette",
@@ -127745,6 +127745,60 @@
       "width": 512,
       "height": 418,
       "created_at": 1796591006
+    },
+    {
+      "id": "trans_f9ad3ee1",
+      "type": "transparent",
+      "category": "Anime",
+      "tags": [
+        "transparent",
+        "anime",
+        "pink",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/anime/f9ad3ee1.webp",
+      "animated": false,
+      "color": "pink",
+      "hex": "#aaaca9",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796592447
+    },
+    {
+      "id": "trans_98a6acad",
+      "type": "transparent",
+      "category": "Anime",
+      "tags": [
+        "transparent",
+        "anime",
+        "pink",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/anime/98a6acad.webp",
+      "animated": false,
+      "color": "pink",
+      "hex": "#b095a2",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796592447
+    },
+    {
+      "id": "trans_a79f475f",
+      "type": "transparent",
+      "category": "Anime",
+      "tags": [
+        "transparent",
+        "anime",
+        "pink",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/anime/a79f475f.webp",
+      "animated": false,
+      "color": "pink",
+      "hex": "#b2c1d9",
+      "width": 276,
+      "height": 128,
+      "created_at": 1796592447
     }
   ]
 }

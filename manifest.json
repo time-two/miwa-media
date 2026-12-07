@@ -2,7 +2,7 @@
   "version": 1,
   "repo": "time-two/miwa-media",
   "branch": "main",
-  "total": 8145,
+  "total": 8405,
   "categories": [
     "Anime",
     "Coquette",
@@ -139626,6 +139626,4686 @@
       "width": 128,
       "height": 128,
       "created_at": 1796647115
+    },
+    {
+      "id": "trans_c2095da0",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/c2095da0.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#5a3540",
+      "width": 144,
+      "height": 128,
+      "created_at": 1796647149
+    },
+    {
+      "id": "trans_c6adedfe",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/c6adedfe.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#3a3a3c",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647149
+    },
+    {
+      "id": "trans_b56c5c79",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/b56c5c79.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#010101",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647149
+    },
+    {
+      "id": "trans_73323050",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/73323050.webp",
+      "animated": false,
+      "color": "white",
+      "hex": "#d7cacd",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647150
+    },
+    {
+      "id": "trans_fe82ae07",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/fe82ae07.webp",
+      "animated": true,
+      "color": "white",
+      "hex": "#e7c4ea",
+      "width": 144,
+      "height": 128,
+      "created_at": 1796647150
+    },
+    {
+      "id": "trans_05e9c2df",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/05e9c2df.webp",
+      "animated": false,
+      "color": "white",
+      "hex": "#d6d6d6",
+      "width": 120,
+      "height": 128,
+      "created_at": 1796647150
+    },
+    {
+      "id": "trans_99ce923a",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/99ce923a.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#231620",
+      "width": 104,
+      "height": 128,
+      "created_at": 1796647150
+    },
+    {
+      "id": "trans_937a70f5",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/937a70f5.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#424141",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647150
+    },
+    {
+      "id": "trans_4e149b57",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/4e149b57.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#5c5149",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647151
+    },
+    {
+      "id": "trans_b08c2231",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/b08c2231.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#292b32",
+      "width": 168,
+      "height": 128,
+      "created_at": 1796647151
+    },
+    {
+      "id": "trans_37c33fb0",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "pink",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/37c33fb0.webp",
+      "animated": true,
+      "color": "pink",
+      "hex": "#c8c8c8",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647151
+    },
+    {
+      "id": "trans_14432a78",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/14432a78.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#282323",
+      "width": 116,
+      "height": 128,
+      "created_at": 1796647151
+    },
+    {
+      "id": "trans_0e7fe88f",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/0e7fe88f.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#2f2d2e",
+      "width": 256,
+      "height": 128,
+      "created_at": 1796647152
+    },
+    {
+      "id": "trans_af91bbb5",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/af91bbb5.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#46423d",
+      "width": 144,
+      "height": 128,
+      "created_at": 1796647152
+    },
+    {
+      "id": "trans_00f74b9f",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/00f74b9f.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#723942",
+      "width": 140,
+      "height": 128,
+      "created_at": 1796647152
+    },
+    {
+      "id": "trans_876aac69",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/876aac69.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#291f28",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647185
+    },
+    {
+      "id": "trans_a829261d",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/a829261d.webp",
+      "animated": false,
+      "color": "green",
+      "hex": "#634b71",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647185
+    },
+    {
+      "id": "trans_32d8e046",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/32d8e046.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#1a100f",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647192
+    },
+    {
+      "id": "trans_8ca64c2a",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/8ca64c2a.webp",
+      "animated": false,
+      "color": "green",
+      "hex": "#5f8384",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647192
+    },
+    {
+      "id": "trans_9eb38225",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/9eb38225.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#192125",
+      "width": 108,
+      "height": 128,
+      "created_at": 1796647192
+    },
+    {
+      "id": "trans_83f3f9d1",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/83f3f9d1.webp",
+      "animated": true,
+      "color": "green",
+      "hex": "#756965",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647192
+    },
+    {
+      "id": "trans_117034b2",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/117034b2.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#5c5152",
+      "width": 356,
+      "height": 128,
+      "created_at": 1796647192
+    },
+    {
+      "id": "trans_bcac1a77",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/bcac1a77.webp",
+      "animated": false,
+      "color": "purple",
+      "hex": "#978a8c",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647193
+    },
+    {
+      "id": "trans_930f619d",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/930f619d.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#493f40",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647193
+    },
+    {
+      "id": "trans_37cb7aaf",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/37cb7aaf.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#c37839",
+      "width": 132,
+      "height": 128,
+      "created_at": 1796647193
+    },
+    {
+      "id": "trans_037a06b4",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/037a06b4.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#978f77",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647193
+    },
+    {
+      "id": "trans_cbd76fe2",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/cbd76fe2.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#66485e",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647193
+    },
+    {
+      "id": "trans_9a203c41",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/9a203c41.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#553436",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647193
+    },
+    {
+      "id": "trans_095f451d",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/095f451d.webp",
+      "animated": false,
+      "color": "green",
+      "hex": "#80716c",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647193
+    },
+    {
+      "id": "trans_bbdf99f4",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/bbdf99f4.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#42266c",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647194
+    },
+    {
+      "id": "trans_3e743765",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/3e743765.webp",
+      "animated": false,
+      "color": "white",
+      "hex": "#d8dce1",
+      "width": 132,
+      "height": 128,
+      "created_at": 1796647194
+    },
+    {
+      "id": "trans_451c3a18",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/451c3a18.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#432b50",
+      "width": 112,
+      "height": 128,
+      "created_at": 1796647194
+    },
+    {
+      "id": "trans_dad5e1f1",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/dad5e1f1.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#282323",
+      "width": 148,
+      "height": 128,
+      "created_at": 1796647194
+    },
+    {
+      "id": "trans_29787de1",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/29787de1.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#61514d",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647194
+    },
+    {
+      "id": "trans_63b2540a",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/63b2540a.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#3d393a",
+      "width": 116,
+      "height": 128,
+      "created_at": 1796647194
+    },
+    {
+      "id": "trans_9910da26",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/9910da26.webp",
+      "animated": true,
+      "color": "purple",
+      "hex": "#8052ee",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647230
+    },
+    {
+      "id": "trans_1f168724",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/1f168724.webp",
+      "animated": true,
+      "color": "purple",
+      "hex": "#6b5197",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647231
+    },
+    {
+      "id": "trans_8a69d9b9",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/8a69d9b9.webp",
+      "animated": true,
+      "color": "purple",
+      "hex": "#71509d",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647231
+    },
+    {
+      "id": "trans_34b4102a",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/34b4102a.webp",
+      "animated": false,
+      "color": "purple",
+      "hex": "#6e3c75",
+      "width": 148,
+      "height": 128,
+      "created_at": 1796647303
+    },
+    {
+      "id": "trans_28d76383",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/28d76383.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#212222",
+      "width": 144,
+      "height": 128,
+      "created_at": 1796647303
+    },
+    {
+      "id": "trans_34d5fa23",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/34d5fa23.webp",
+      "animated": true,
+      "color": "purple",
+      "hex": "#701487",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647303
+    },
+    {
+      "id": "trans_8eac5033",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/8eac5033.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#261f23",
+      "width": 160,
+      "height": 128,
+      "created_at": 1796647303
+    },
+    {
+      "id": "trans_eae8112c",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/eae8112c.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#561f79",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647303
+    },
+    {
+      "id": "trans_d3f8e937",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/d3f8e937.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#474c32",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647303
+    },
+    {
+      "id": "trans_db76ff04",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/db76ff04.webp",
+      "animated": true,
+      "color": "purple",
+      "hex": "#71228e",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647304
+    },
+    {
+      "id": "trans_d5d949c0",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/d5d949c0.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#54392e",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647304
+    },
+    {
+      "id": "trans_2d2c7a5a",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "pink",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/2d2c7a5a.webp",
+      "animated": true,
+      "color": "pink",
+      "hex": "#aab8d2",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647304
+    },
+    {
+      "id": "trans_81daa5dd",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/81daa5dd.webp",
+      "animated": true,
+      "color": "warm",
+      "hex": "#a9785e",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647304
+    },
+    {
+      "id": "trans_bd271822",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/bd271822.webp",
+      "animated": true,
+      "color": "red",
+      "hex": "#794d3e",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647304
+    },
+    {
+      "id": "trans_1f188e64",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/1f188e64.webp",
+      "animated": false,
+      "color": "white",
+      "hex": "#fdfdfc",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647304
+    },
+    {
+      "id": "trans_f33451aa",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/f33451aa.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#35322f",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647304
+    },
+    {
+      "id": "trans_0cd1ba2f",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/0cd1ba2f.webp",
+      "animated": true,
+      "color": "purple",
+      "hex": "#6a537e",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647305
+    },
+    {
+      "id": "trans_39ef5385",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/39ef5385.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#291c2b",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647305
+    },
+    {
+      "id": "trans_51492c8d",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/51492c8d.webp",
+      "animated": true,
+      "color": "purple",
+      "hex": "#665b98",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647305
+    },
+    {
+      "id": "trans_48a3eaa1",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/48a3eaa1.webp",
+      "animated": true,
+      "color": "warm",
+      "hex": "#a28c63",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647305
+    },
+    {
+      "id": "trans_54dca3cb",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/54dca3cb.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#2c2c26",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647329
+    },
+    {
+      "id": "trans_2a335a64",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/2a335a64.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#a48641",
+      "width": 144,
+      "height": 128,
+      "created_at": 1796647329
+    },
+    {
+      "id": "trans_41b6f657",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/41b6f657.webp",
+      "animated": true,
+      "color": "warm",
+      "hex": "#c6930f",
+      "width": 108,
+      "height": 96,
+      "created_at": 1796647329
+    },
+    {
+      "id": "trans_c010497f",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/c010497f.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#352b37",
+      "width": 184,
+      "height": 128,
+      "created_at": 1796647329
+    },
+    {
+      "id": "trans_62423f9a",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/62423f9a.webp",
+      "animated": false,
+      "color": "white",
+      "hex": "#d4d4d4",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647329
+    },
+    {
+      "id": "trans_f6e70846",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/f6e70846.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#2d2e2c",
+      "width": 320,
+      "height": 128,
+      "created_at": 1796647329
+    },
+    {
+      "id": "trans_d25104e4",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/d25104e4.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#b67d69",
+      "width": 228,
+      "height": 128,
+      "created_at": 1796647329
+    },
+    {
+      "id": "trans_bcbeff4a",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/bcbeff4a.webp",
+      "animated": true,
+      "color": "red",
+      "hex": "#8e6047",
+      "width": 144,
+      "height": 128,
+      "created_at": 1796647329
+    },
+    {
+      "id": "trans_841fdecf",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/841fdecf.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#493830",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647329
+    },
+    {
+      "id": "trans_269f1a32",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/269f1a32.webp",
+      "animated": true,
+      "color": "green",
+      "hex": "#6d5b56",
+      "width": 192,
+      "height": 128,
+      "created_at": 1796647330
+    },
+    {
+      "id": "trans_5cc76277",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/5cc76277.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#63483e",
+      "width": 200,
+      "height": 128,
+      "created_at": 1796647338
+    },
+    {
+      "id": "trans_5be2d24b",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/5be2d24b.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#2d2c30",
+      "width": 104,
+      "height": 128,
+      "created_at": 1796647338
+    },
+    {
+      "id": "trans_2370006b",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/2370006b.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#754d36",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647338
+    },
+    {
+      "id": "trans_12ed6872",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/12ed6872.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#352c25",
+      "width": 112,
+      "height": 128,
+      "created_at": 1796647338
+    },
+    {
+      "id": "trans_636db915",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/636db915.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#54443c",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647338
+    },
+    {
+      "id": "trans_7b6e1766",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/7b6e1766.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#624063",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647338
+    },
+    {
+      "id": "trans_bf914dd6",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/bf914dd6.webp",
+      "animated": false,
+      "color": "purple",
+      "hex": "#6b4697",
+      "width": 164,
+      "height": 128,
+      "created_at": 1796647338
+    },
+    {
+      "id": "trans_668d03d6",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "blue",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/668d03d6.webp",
+      "animated": true,
+      "color": "blue",
+      "hex": "#5ebfd5",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647338
+    },
+    {
+      "id": "trans_ef65ed99",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/ef65ed99.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#ae902d",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647338
+    },
+    {
+      "id": "trans_0770203a",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/0770203a.webp",
+      "animated": true,
+      "color": "red",
+      "hex": "#784f43",
+      "width": 132,
+      "height": 128,
+      "created_at": 1796647338
+    },
+    {
+      "id": "trans_adb774a0",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/adb774a0.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#deaa29",
+      "width": 132,
+      "height": 128,
+      "created_at": 1796647338
+    },
+    {
+      "id": "trans_7a71d516",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/7a71d516.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#272e39",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647339
+    },
+    {
+      "id": "trans_e55c6aa0",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/e55c6aa0.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#291b19",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647339
+    },
+    {
+      "id": "trans_3dfc8299",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "pink",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/3dfc8299.webp",
+      "animated": true,
+      "color": "pink",
+      "hex": "#c4aae0",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647339
+    },
+    {
+      "id": "trans_d3a1ef39",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/d3a1ef39.webp",
+      "animated": true,
+      "color": "warm",
+      "hex": "#bb8b81",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647339
+    },
+    {
+      "id": "trans_01d404c7",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/01d404c7.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#9b624a",
+      "width": 156,
+      "height": 128,
+      "created_at": 1796647339
+    },
+    {
+      "id": "trans_d7b3dbf1",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/d7b3dbf1.webp",
+      "animated": false,
+      "color": "purple",
+      "hex": "#40468a",
+      "width": 192,
+      "height": 128,
+      "created_at": 1796647339
+    },
+    {
+      "id": "trans_42b77404",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/42b77404.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#5d3b2e",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647339
+    },
+    {
+      "id": "trans_d4fc3a0d",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/d4fc3a0d.webp",
+      "animated": false,
+      "color": "green",
+      "hex": "#756f65",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647339
+    },
+    {
+      "id": "trans_179af9b9",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/179af9b9.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#936251",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647339
+    },
+    {
+      "id": "trans_eaed2061",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/eaed2061.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#573a3e",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647339
+    },
+    {
+      "id": "trans_90424066",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/90424066.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#262223",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647339
+    },
+    {
+      "id": "trans_87aae63a",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/87aae63a.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#5d474a",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647339
+    },
+    {
+      "id": "trans_65e93936",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/65e93936.webp",
+      "animated": true,
+      "color": "purple",
+      "hex": "#7e6991",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647339
+    },
+    {
+      "id": "trans_30d2814b",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/30d2814b.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#2e2025",
+      "width": 116,
+      "height": 128,
+      "created_at": 1796647339
+    },
+    {
+      "id": "trans_4aa2caf0",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/4aa2caf0.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#555d3b",
+      "width": 168,
+      "height": 128,
+      "created_at": 1796647339
+    },
+    {
+      "id": "trans_e138a233",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/e138a233.webp",
+      "animated": true,
+      "color": "green",
+      "hex": "#4c8c1c",
+      "width": 140,
+      "height": 128,
+      "created_at": 1796647340
+    },
+    {
+      "id": "trans_20da9b03",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/20da9b03.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#182439",
+      "width": 132,
+      "height": 128,
+      "created_at": 1796647340
+    },
+    {
+      "id": "trans_1666d2d2",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/1666d2d2.webp",
+      "animated": true,
+      "color": "warm",
+      "hex": "#c58f42",
+      "width": 384,
+      "height": 108,
+      "created_at": 1796647340
+    },
+    {
+      "id": "trans_707c02bb",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/707c02bb.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#532f00",
+      "width": 112,
+      "height": 96,
+      "created_at": 1796647340
+    },
+    {
+      "id": "trans_b99f56b8",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/b99f56b8.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#3a4c79",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647340
+    },
+    {
+      "id": "trans_62e57729",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/62e57729.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#101210",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647340
+    },
+    {
+      "id": "trans_85932168",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/85932168.webp",
+      "animated": true,
+      "color": "green",
+      "hex": "#51695d",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647340
+    },
+    {
+      "id": "trans_1eb7bc9f",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/1eb7bc9f.webp",
+      "animated": true,
+      "color": "white",
+      "hex": "#fcfbfc",
+      "width": 256,
+      "height": 128,
+      "created_at": 1796647354
+    },
+    {
+      "id": "trans_c6d280d9",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/c6d280d9.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#893e48",
+      "width": 108,
+      "height": 128,
+      "created_at": 1796647354
+    },
+    {
+      "id": "trans_51389e70",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "pink",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/51389e70.webp",
+      "animated": true,
+      "color": "pink",
+      "hex": "#ce86a1",
+      "width": 200,
+      "height": 128,
+      "created_at": 1796647355
+    },
+    {
+      "id": "trans_b6bdbf9b",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/b6bdbf9b.webp",
+      "animated": false,
+      "color": "green",
+      "hex": "#7c767c",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647356
+    },
+    {
+      "id": "trans_5c930e0f",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/5c930e0f.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#c37671",
+      "width": 180,
+      "height": 128,
+      "created_at": 1796647356
+    },
+    {
+      "id": "trans_3ac35395",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/3ac35395.webp",
+      "animated": false,
+      "color": "purple",
+      "hex": "#90688b",
+      "width": 220,
+      "height": 128,
+      "created_at": 1796647356
+    },
+    {
+      "id": "trans_c7616721",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/c7616721.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#27434d",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647356
+    },
+    {
+      "id": "trans_af7a4ece",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/af7a4ece.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#4b3945",
+      "width": 384,
+      "height": 128,
+      "created_at": 1796647356
+    },
+    {
+      "id": "trans_39177184",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/39177184.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#595437",
+      "width": 268,
+      "height": 128,
+      "created_at": 1796647356
+    },
+    {
+      "id": "trans_e07586c7",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/e07586c7.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#4e5b31",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647356
+    },
+    {
+      "id": "trans_820950aa",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/820950aa.webp",
+      "animated": false,
+      "color": "green",
+      "hex": "#8b7376",
+      "width": 384,
+      "height": 128,
+      "created_at": 1796647356
+    },
+    {
+      "id": "trans_d33e3265",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/d33e3265.webp",
+      "animated": true,
+      "color": "red",
+      "hex": "#ab3a3c",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647356
+    },
+    {
+      "id": "trans_89796b05",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/89796b05.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#352b2f",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647356
+    },
+    {
+      "id": "trans_0d1ff713",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/0d1ff713.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#1d1616",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647357
+    },
+    {
+      "id": "trans_b067ae95",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/b067ae95.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#816762",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647357
+    },
+    {
+      "id": "trans_9fc49380",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/9fc49380.webp",
+      "animated": true,
+      "color": "green",
+      "hex": "#64853f",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647357
+    },
+    {
+      "id": "trans_123ba1e6",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/123ba1e6.webp",
+      "animated": false,
+      "color": "green",
+      "hex": "#8b857d",
+      "width": 184,
+      "height": 128,
+      "created_at": 1796647357
+    },
+    {
+      "id": "trans_c70e5ec1",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/c70e5ec1.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#55473e",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647357
+    },
+    {
+      "id": "trans_fd821616",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/fd821616.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#3c3030",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647357
+    },
+    {
+      "id": "trans_117c30eb",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/117c30eb.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#770903",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647357
+    },
+    {
+      "id": "trans_85eeae94",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/85eeae94.webp",
+      "animated": true,
+      "color": "green",
+      "hex": "#5b5b5b",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647357
+    },
+    {
+      "id": "trans_f977052d",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/f977052d.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#252522",
+      "width": 140,
+      "height": 128,
+      "created_at": 1796647357
+    },
+    {
+      "id": "trans_44987a44",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/44987a44.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#db9d29",
+      "width": 188,
+      "height": 128,
+      "created_at": 1796647357
+    },
+    {
+      "id": "trans_6e294b47",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/6e294b47.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#4a2e22",
+      "width": 140,
+      "height": 128,
+      "created_at": 1796647357
+    },
+    {
+      "id": "trans_170c3ccd",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/170c3ccd.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#3a0075",
+      "width": 100,
+      "height": 128,
+      "created_at": 1796647357
+    },
+    {
+      "id": "trans_d9c46f75",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/d9c46f75.webp",
+      "animated": true,
+      "color": "purple",
+      "hex": "#7e6aa1",
+      "width": 168,
+      "height": 128,
+      "created_at": 1796647357
+    },
+    {
+      "id": "trans_e5f4da46",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/e5f4da46.webp",
+      "animated": true,
+      "color": "green",
+      "hex": "#87757a",
+      "width": 136,
+      "height": 128,
+      "created_at": 1796647358
+    },
+    {
+      "id": "trans_7b91a83a",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/7b91a83a.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#664b44",
+      "width": 228,
+      "height": 128,
+      "created_at": 1796647366
+    },
+    {
+      "id": "trans_4b6d0712",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/4b6d0712.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#3f123d",
+      "width": 212,
+      "height": 128,
+      "created_at": 1796647366
+    },
+    {
+      "id": "trans_ffd6eda4",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/ffd6eda4.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#864d3c",
+      "width": 192,
+      "height": 128,
+      "created_at": 1796647366
+    },
+    {
+      "id": "trans_0df04b29",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/0df04b29.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#946f65",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647366
+    },
+    {
+      "id": "trans_184715b1",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/184715b1.webp",
+      "animated": false,
+      "color": "white",
+      "hex": "#fcfcfc",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647367
+    },
+    {
+      "id": "trans_f3886e10",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/f3886e10.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#353433",
+      "width": 124,
+      "height": 128,
+      "created_at": 1796647367
+    },
+    {
+      "id": "trans_45d5c161",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/45d5c161.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#574362",
+      "width": 96,
+      "height": 128,
+      "created_at": 1796647367
+    },
+    {
+      "id": "trans_b69ab94a",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "pink",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/b69ab94a.webp",
+      "animated": true,
+      "color": "pink",
+      "hex": "#c990b1",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647367
+    },
+    {
+      "id": "trans_5fc5cf53",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/5fc5cf53.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#293138",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647367
+    },
+    {
+      "id": "trans_61c5f487",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "pink",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/61c5f487.webp",
+      "animated": true,
+      "color": "pink",
+      "hex": "#e083bd",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647368
+    },
+    {
+      "id": "trans_1faa4dd2",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/1faa4dd2.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#383b34",
+      "width": 168,
+      "height": 128,
+      "created_at": 1796647368
+    },
+    {
+      "id": "trans_ca1c6c78",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/ca1c6c78.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#a3866f",
+      "width": 96,
+      "height": 128,
+      "created_at": 1796647368
+    },
+    {
+      "id": "trans_3caede41",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/3caede41.webp",
+      "animated": true,
+      "color": "green",
+      "hex": "#5b6866",
+      "width": 204,
+      "height": 128,
+      "created_at": 1796647368
+    },
+    {
+      "id": "trans_77fd3326",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/77fd3326.webp",
+      "animated": true,
+      "color": "red",
+      "hex": "#884c37",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647368
+    },
+    {
+      "id": "trans_b3462b85",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/b3462b85.webp",
+      "animated": false,
+      "color": "white",
+      "hex": "#f1e1e6",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647368
+    },
+    {
+      "id": "trans_497ba12d",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/497ba12d.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#663b40",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647368
+    },
+    {
+      "id": "trans_84912bd6",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/84912bd6.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#6e4734",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647368
+    },
+    {
+      "id": "trans_3541ab22",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "pink",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/3541ab22.webp",
+      "animated": true,
+      "color": "pink",
+      "hex": "#baa99f",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647369
+    },
+    {
+      "id": "trans_c47531fa",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/c47531fa.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#3d5945",
+      "width": 116,
+      "height": 128,
+      "created_at": 1796647369
+    },
+    {
+      "id": "trans_7693fb1f",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/7693fb1f.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#4d3248",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647369
+    },
+    {
+      "id": "trans_c709d1ec",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/c709d1ec.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#2c235a",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647369
+    },
+    {
+      "id": "trans_ac9cd609",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/ac9cd609.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#724736",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647369
+    },
+    {
+      "id": "trans_e67d0d40",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/e67d0d40.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#5b3a1f",
+      "width": 188,
+      "height": 128,
+      "created_at": 1796647369
+    },
+    {
+      "id": "trans_7cc50507",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/7cc50507.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#926856",
+      "width": 96,
+      "height": 128,
+      "created_at": 1796647369
+    },
+    {
+      "id": "trans_fd03513a",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/fd03513a.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#5c366a",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647383
+    },
+    {
+      "id": "trans_116aea1b",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/116aea1b.webp",
+      "animated": false,
+      "color": "green",
+      "hex": "#5b5a61",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647383
+    },
+    {
+      "id": "trans_4c078d35",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/4c078d35.webp",
+      "animated": true,
+      "color": "purple",
+      "hex": "#868193",
+      "width": 384,
+      "height": 124,
+      "created_at": 1796647383
+    },
+    {
+      "id": "trans_2eefdde8",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/2eefdde8.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#72462a",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647383
+    },
+    {
+      "id": "trans_234a26c0",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/234a26c0.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#8d3e3e",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647383
+    },
+    {
+      "id": "trans_e4bd49e5",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/e4bd49e5.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#151f27",
+      "width": 136,
+      "height": 128,
+      "created_at": 1796647383
+    },
+    {
+      "id": "trans_2f903a88",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "blue",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/2f903a88.webp",
+      "animated": true,
+      "color": "blue",
+      "hex": "#5088a9",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647383
+    },
+    {
+      "id": "trans_45ffe42d",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/45ffe42d.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#894e33",
+      "width": 120,
+      "height": 128,
+      "created_at": 1796647383
+    },
+    {
+      "id": "trans_65a5be75",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/65a5be75.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#42303c",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647383
+    },
+    {
+      "id": "trans_756a2ef3",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/756a2ef3.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#302c34",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647383
+    },
+    {
+      "id": "trans_94f930ad",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "pink",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/94f930ad.webp",
+      "animated": true,
+      "color": "pink",
+      "hex": "#b0c1bc",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647383
+    },
+    {
+      "id": "trans_0a9e0061",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/0a9e0061.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#342d26",
+      "width": 152,
+      "height": 128,
+      "created_at": 1796647384
+    },
+    {
+      "id": "trans_ed6b57fe",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/ed6b57fe.webp",
+      "animated": false,
+      "color": "green",
+      "hex": "#674e62",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647384
+    },
+    {
+      "id": "trans_393ef9f5",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/393ef9f5.webp",
+      "animated": false,
+      "color": "green",
+      "hex": "#7a6c56",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647384
+    },
+    {
+      "id": "trans_5f7d0785",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/5f7d0785.webp",
+      "animated": false,
+      "color": "green",
+      "hex": "#6e7a94",
+      "width": 196,
+      "height": 128,
+      "created_at": 1796647384
+    },
+    {
+      "id": "trans_1f5fb134",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/1f5fb134.webp",
+      "animated": false,
+      "color": "white",
+      "hex": "#eadbe3",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647384
+    },
+    {
+      "id": "trans_14006927",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/14006927.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#312f2f",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647384
+    },
+    {
+      "id": "trans_45f3d92c",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/45f3d92c.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#3a2c28",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647384
+    },
+    {
+      "id": "trans_5c396524",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/5c396524.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#504f53",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647384
+    },
+    {
+      "id": "trans_832b07cc",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/832b07cc.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#1a1232",
+      "width": 144,
+      "height": 128,
+      "created_at": 1796647384
+    },
+    {
+      "id": "trans_140c5cc9",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/140c5cc9.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#674c48",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647384
+    },
+    {
+      "id": "trans_0c12518c",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/0c12518c.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#035e3c",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647385
+    },
+    {
+      "id": "trans_e49fa68d",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/e49fa68d.webp",
+      "animated": true,
+      "color": "green",
+      "hex": "#59743f",
+      "width": 152,
+      "height": 128,
+      "created_at": 1796647385
+    },
+    {
+      "id": "trans_719bca2f",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/719bca2f.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#584942",
+      "width": 144,
+      "height": 128,
+      "created_at": 1796647385
+    },
+    {
+      "id": "trans_135b34bd",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/135b34bd.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#cda31e",
+      "width": 116,
+      "height": 128,
+      "created_at": 1796647385
+    },
+    {
+      "id": "trans_1415befb",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/1415befb.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#352e30",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647385
+    },
+    {
+      "id": "trans_79acb0ce",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/79acb0ce.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#5a4654",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647385
+    },
+    {
+      "id": "trans_91f2714c",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/91f2714c.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#755b5b",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647385
+    },
+    {
+      "id": "trans_67447bc3",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/67447bc3.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#5c464b",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647385
+    },
+    {
+      "id": "trans_409dda8c",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/409dda8c.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#bc9d61",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647385
+    },
+    {
+      "id": "trans_a1df92ce",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/a1df92ce.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#a42f3c",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647385
+    },
+    {
+      "id": "trans_0700a146",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/0700a146.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#1d1916",
+      "width": 140,
+      "height": 128,
+      "created_at": 1796647385
+    },
+    {
+      "id": "trans_4e332c54",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "blue",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/4e332c54.webp",
+      "animated": true,
+      "color": "blue",
+      "hex": "#74b7e8",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647387
+    },
+    {
+      "id": "trans_db00cbdc",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "pink",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/db00cbdc.webp",
+      "animated": true,
+      "color": "pink",
+      "hex": "#d995aa",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647394
+    },
+    {
+      "id": "trans_56ea9f6d",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "blue",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/56ea9f6d.webp",
+      "animated": false,
+      "color": "blue",
+      "hex": "#8fa3e9",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647396
+    },
+    {
+      "id": "trans_b8d0968b",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/b8d0968b.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#5f4531",
+      "width": 204,
+      "height": 128,
+      "created_at": 1796647400
+    },
+    {
+      "id": "trans_638e2a33",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/638e2a33.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#b58e75",
+      "width": 316,
+      "height": 128,
+      "created_at": 1796647400
+    },
+    {
+      "id": "trans_7a95c536",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/7a95c536.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#565656",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647401
+    },
+    {
+      "id": "trans_82ce5cb0",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/82ce5cb0.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#564d53",
+      "width": 148,
+      "height": 128,
+      "created_at": 1796647401
+    },
+    {
+      "id": "trans_3299fcfc",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/3299fcfc.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#3d332c",
+      "width": 384,
+      "height": 128,
+      "created_at": 1796647402
+    },
+    {
+      "id": "trans_47200787",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/47200787.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#71462e",
+      "width": 384,
+      "height": 128,
+      "created_at": 1796647403
+    },
+    {
+      "id": "trans_5a37397d",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/5a37397d.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#9a6a69",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647405
+    },
+    {
+      "id": "trans_801ff302",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/801ff302.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#1d1515",
+      "width": 124,
+      "height": 128,
+      "created_at": 1796647405
+    },
+    {
+      "id": "trans_4df581da",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/4df581da.webp",
+      "animated": false,
+      "color": "green",
+      "hex": "#6a9088",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647405
+    },
+    {
+      "id": "trans_e98a09c3",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/e98a09c3.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#463832",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647405
+    },
+    {
+      "id": "trans_50b6bf33",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/50b6bf33.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#42017e",
+      "width": 168,
+      "height": 128,
+      "created_at": 1796647405
+    },
+    {
+      "id": "trans_a0bd1209",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/a0bd1209.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#252124",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647405
+    },
+    {
+      "id": "trans_ea4c0f39",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/ea4c0f39.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#bf7c51",
+      "width": 384,
+      "height": 128,
+      "created_at": 1796647405
+    },
+    {
+      "id": "trans_aab31b99",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/aab31b99.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#978278",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647405
+    },
+    {
+      "id": "trans_09a42c1f",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/09a42c1f.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#d0b387",
+      "width": 264,
+      "height": 128,
+      "created_at": 1796647406
+    },
+    {
+      "id": "trans_860fc434",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/860fc434.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#16111a",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647406
+    },
+    {
+      "id": "trans_e8a81d4a",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/e8a81d4a.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#7c4a4e",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647406
+    },
+    {
+      "id": "trans_9c8fcb31",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/9c8fcb31.webp",
+      "animated": true,
+      "color": "white",
+      "hex": "#fbd6dc",
+      "width": 144,
+      "height": 128,
+      "created_at": 1796647406
+    },
+    {
+      "id": "trans_9bdb285b",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/9bdb285b.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#564433",
+      "width": 220,
+      "height": 128,
+      "created_at": 1796647407
+    },
+    {
+      "id": "trans_3e878e4a",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/3e878e4a.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#4d2229",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647409
+    },
+    {
+      "id": "trans_6947db92",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/6947db92.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#5c4036",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647414
+    },
+    {
+      "id": "trans_74ecbe0d",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/74ecbe0d.webp",
+      "animated": false,
+      "color": "green",
+      "hex": "#466b3c",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647414
+    },
+    {
+      "id": "trans_a90cbbab",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/a90cbbab.webp",
+      "animated": true,
+      "color": "purple",
+      "hex": "#775f84",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647415
+    },
+    {
+      "id": "trans_f4583174",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/f4583174.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#050505",
+      "width": 204,
+      "height": 128,
+      "created_at": 1796647416
+    },
+    {
+      "id": "trans_fb44fe60",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/fb44fe60.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#35322e",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647416
+    },
+    {
+      "id": "trans_873cb368",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/873cb368.webp",
+      "animated": true,
+      "color": "black",
+      "hex": "#54535d",
+      "width": 172,
+      "height": 128,
+      "created_at": 1796647416
+    },
+    {
+      "id": "trans_359cede5",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/359cede5.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#baa68c",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647416
+    },
+    {
+      "id": "trans_9b423d6e",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/9b423d6e.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#38312d",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647416
+    },
+    {
+      "id": "trans_2df1d824",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/2df1d824.webp",
+      "animated": false,
+      "color": "white",
+      "hex": "#d2d5d5",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647416
+    },
+    {
+      "id": "trans_48842719",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/48842719.webp",
+      "animated": false,
+      "color": "white",
+      "hex": "#d2d5d5",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647416
+    },
+    {
+      "id": "trans_c74bec88",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/c74bec88.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#baa68c",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647416
+    },
+    {
+      "id": "trans_0e0f5a3c",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/0e0f5a3c.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#b4ae99",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647416
+    },
+    {
+      "id": "trans_da0086df",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/da0086df.webp",
+      "animated": false,
+      "color": "white",
+      "hex": "#d2d3d2",
+      "width": 280,
+      "height": 128,
+      "created_at": 1796647416
+    },
+    {
+      "id": "trans_f2fe7a66",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/f2fe7a66.webp",
+      "animated": true,
+      "color": "green",
+      "hex": "#757665",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647416
+    },
+    {
+      "id": "trans_e3ee4834",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/e3ee4834.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#b08a78",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647417
+    },
+    {
+      "id": "trans_1c85c33f",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/1c85c33f.webp",
+      "animated": false,
+      "color": "white",
+      "hex": "#ccd6dd",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647417
+    },
+    {
+      "id": "trans_0726d04c",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/0726d04c.webp",
+      "animated": false,
+      "color": "white",
+      "hex": "#c7caca",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647417
+    },
+    {
+      "id": "trans_a95bfeb0",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/a95bfeb0.webp",
+      "animated": true,
+      "color": "white",
+      "hex": "#d0d2d4",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647417
+    },
+    {
+      "id": "trans_bc86de01",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/bc86de01.webp",
+      "animated": true,
+      "color": "warm",
+      "hex": "#96806b",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647417
+    },
+    {
+      "id": "trans_586452c3",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/586452c3.webp",
+      "animated": false,
+      "color": "white",
+      "hex": "#ccd6dd",
+      "width": 112,
+      "height": 128,
+      "created_at": 1796647417
+    },
+    {
+      "id": "trans_7110ab58",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "pink",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/7110ab58.webp",
+      "animated": false,
+      "color": "pink",
+      "hex": "#c8c9c9",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647417
+    },
+    {
+      "id": "trans_94d71c8d",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/94d71c8d.webp",
+      "animated": false,
+      "color": "purple",
+      "hex": "#9b9b9b",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647417
+    },
+    {
+      "id": "trans_08a46b0c",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/08a46b0c.webp",
+      "animated": false,
+      "color": "purple",
+      "hex": "#7e889e",
+      "width": 108,
+      "height": 128,
+      "created_at": 1796647417
+    },
+    {
+      "id": "trans_21b544a2",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/21b544a2.webp",
+      "animated": true,
+      "color": "green",
+      "hex": "#7a7867",
+      "width": 124,
+      "height": 128,
+      "created_at": 1796647426
+    },
+    {
+      "id": "trans_bf4f4634",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "pink",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/bf4f4634.webp",
+      "animated": false,
+      "color": "pink",
+      "hex": "#dbccb8",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647427
+    },
+    {
+      "id": "trans_d9e7cb60",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/d9e7cb60.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#a16f4f",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647427
+    },
+    {
+      "id": "trans_2df10370",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/2df10370.webp",
+      "animated": true,
+      "color": "green",
+      "hex": "#797767",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647427
+    },
+    {
+      "id": "trans_a6808891",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "white",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/a6808891.webp",
+      "animated": true,
+      "color": "white",
+      "hex": "#ececec",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647427
+    },
+    {
+      "id": "trans_42f24961",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/42f24961.webp",
+      "animated": false,
+      "color": "green",
+      "hex": "#7aa07d",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647427
+    },
+    {
+      "id": "trans_7fa11b46",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "pink",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/7fa11b46.webp",
+      "animated": false,
+      "color": "pink",
+      "hex": "#c7c8c7",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647427
+    },
+    {
+      "id": "trans_bef2412d",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "pink",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/bef2412d.webp",
+      "animated": false,
+      "color": "pink",
+      "hex": "#b2aa9d",
+      "width": 136,
+      "height": 128,
+      "created_at": 1796647427
+    },
+    {
+      "id": "trans_b0d636fb",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/b0d636fb.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#bd5b44",
+      "width": 120,
+      "height": 128,
+      "created_at": 1796647427
+    },
+    {
+      "id": "trans_415b76fc",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/415b76fc.webp",
+      "animated": true,
+      "color": "green",
+      "hex": "#77725c",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647427
+    },
+    {
+      "id": "trans_b3020606",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/b3020606.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#b6a490",
+      "width": 100,
+      "height": 128,
+      "created_at": 1796647427
+    },
+    {
+      "id": "trans_6e76a373",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/6e76a373.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#a48f65",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647427
+    },
+    {
+      "id": "trans_56b2001c",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "pink",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/56b2001c.webp",
+      "animated": false,
+      "color": "pink",
+      "hex": "#df9f9c",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647427
+    },
+    {
+      "id": "trans_0e171e1c",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/0e171e1c.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#ac9983",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647427
+    },
+    {
+      "id": "trans_6b434b2c",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/6b434b2c.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#2a2b3f",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647427
+    },
+    {
+      "id": "trans_bd355756",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "red",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/bd355756.webp",
+      "animated": false,
+      "color": "red",
+      "hex": "#922214",
+      "width": 144,
+      "height": 128,
+      "created_at": 1796647428
+    },
+    {
+      "id": "trans_b82e8ee3",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "pink",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/b82e8ee3.webp",
+      "animated": true,
+      "color": "pink",
+      "hex": "#afb0a3",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647428
+    },
+    {
+      "id": "trans_972a5bfc",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "pink",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/972a5bfc.webp",
+      "animated": false,
+      "color": "pink",
+      "hex": "#babeba",
+      "width": 120,
+      "height": 128,
+      "created_at": 1796647428
+    },
+    {
+      "id": "trans_4fd2ad1c",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/4fd2ad1c.webp",
+      "animated": false,
+      "color": "green",
+      "hex": "#445c74",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647428
+    },
+    {
+      "id": "trans_b06f33c6",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "pink",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/b06f33c6.webp",
+      "animated": false,
+      "color": "pink",
+      "hex": "#c3a3dd",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647428
+    },
+    {
+      "id": "trans_ed67fbb6",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "pink",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/ed67fbb6.webp",
+      "animated": false,
+      "color": "pink",
+      "hex": "#b3aa9d",
+      "width": 136,
+      "height": 128,
+      "created_at": 1796647428
+    },
+    {
+      "id": "trans_e97648f1",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/e97648f1.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#310000",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647428
+    },
+    {
+      "id": "trans_f0138297",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/f0138297.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#403329",
+      "width": 108,
+      "height": 128,
+      "created_at": 1796647428
+    },
+    {
+      "id": "trans_dc69a4a3",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/dc69a4a3.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#53302f",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647428
+    },
+    {
+      "id": "trans_7f5a902a",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/7f5a902a.webp",
+      "animated": false,
+      "color": "green",
+      "hex": "#7a7c64",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647428
+    },
+    {
+      "id": "trans_f638279f",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/f638279f.webp",
+      "animated": false,
+      "color": "purple",
+      "hex": "#938ecd",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647428
+    },
+    {
+      "id": "trans_14ae5697",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/14ae5697.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#43361a",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647428
+    },
+    {
+      "id": "trans_5e9463c2",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/5e9463c2.webp",
+      "animated": false,
+      "color": "green",
+      "hex": "#7f7660",
+      "width": 112,
+      "height": 128,
+      "created_at": 1796647428
+    },
+    {
+      "id": "trans_156e8d9d",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/156e8d9d.webp",
+      "animated": true,
+      "color": "green",
+      "hex": "#76b39f",
+      "width": 124,
+      "height": 128,
+      "created_at": 1796647429
+    },
+    {
+      "id": "trans_939b1304",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "purple",
+        "animated"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/939b1304.webp",
+      "animated": true,
+      "color": "purple",
+      "hex": "#999999",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647430
+    },
+    {
+      "id": "trans_4928b7fd",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "green",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/4928b7fd.webp",
+      "animated": false,
+      "color": "green",
+      "hex": "#5e545d",
+      "width": 100,
+      "height": 128,
+      "created_at": 1796647436
+    },
+    {
+      "id": "trans_12b4f93d",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "black",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/12b4f93d.webp",
+      "animated": false,
+      "color": "black",
+      "hex": "#322722",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647436
+    },
+    {
+      "id": "trans_e8ef9bc9",
+      "type": "transparent",
+      "category": "Dark & Goth",
+      "tags": [
+        "transparent",
+        "dark-goth",
+        "warm",
+        "cutout"
+      ],
+      "url": "https://raw.githubusercontent.com/time-two/miwa-media/main/transparent/dark-goth/e8ef9bc9.webp",
+      "animated": false,
+      "color": "warm",
+      "hex": "#ccc240",
+      "width": 128,
+      "height": 128,
+      "created_at": 1796647436
     }
   ]
 }
